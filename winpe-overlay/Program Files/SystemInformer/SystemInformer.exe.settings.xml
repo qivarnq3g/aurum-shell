@@ -1,0 +1,7 @@
+﻿<settings>
+  <setting name="EnableThemeSupport">1</setting>
+  <setting name="ThemeMode">0</setting>
+  <setting name="ThemeModeMigrated">1</setting>
+  <setting name="EnableThemeAnimation">1</setting>
+  <setting name="FirstRun">0</setting>
+</settings>

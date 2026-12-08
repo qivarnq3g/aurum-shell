@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ExplorerPlusPlus>
+  <Settings>
+    <Setting name="Theme">1</Setting>
+    <Setting name="IconTheme">2</Setting>
+    <Setting name="UseFullRowSelect">yes</Setting>
+    <Setting name="ShowStatusBar">yes</Setting>
+    <Setting name="ShowDrivesToolbar">yes</Setting>
+    <Setting name="AlwaysShowTabBar">yes</Setting>
+  </Settings>
+</ExplorerPlusPlus>

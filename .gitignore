@@ -1,0 +1,16 @@
+/iso/
+/PhoenixPE/
+/out/
+/hyperv-tmp/
+/scratch/
+/golden-shell/target/
+/assets/gonavo/
+/assets/golden-shell-monitor-preview.png
+/assets/golden-shell-preview-clear.png
+*.iso
+*.wim
+*.esd
+*.exe
+*.dll
+*.log
+golden-shell-bench.txt
